@@ -1,10 +1,12 @@
+
 export interface PropertyProps {
+  id: number;
   name: string;
   address: {
     state: string;
     city: string;
-    country: string;
-  };
+    country: string;  
+  },
   rating: number;
   category: string[];
   price: number;
@@ -14,5 +16,11 @@ export interface PropertyProps {
     occupants: string;
   };
   image: string;
-  discount?: string;
+  description?: string;
+  discount: string;
+}
+
+
+export interface PropertyReviews {
+  propertyId: number | string
 }

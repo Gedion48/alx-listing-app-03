@@ -1,10 +1,15 @@
-export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
+
+import { PropertyProps } from "@/interfaces";
+
+
+export const PROPERTYLISTINGSAMPLE = [
   {
+    id: 1,
     name: "Villa Ocean Breeze",
     address: {
-      state: "Seminyak",
+      state: " Seminyak",
       city: "Bali",
-      country: "Indonesia"
+      country: "Indonesia",
     },
     rating: 4.89,
     category: ["Luxury Villa", "Pool", "Free Parking"],
@@ -14,10 +19,11 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "3",
       occupants: "4-6"
     },
-    image: "https://example.com/image1.jpg",
+    image: "/assets/images/villlarrecife.png",
     discount: ""
   },
   {
+    id: 2,
     name: "Mountain Escape Chalet",
     address: {
       state: "Aspen",
@@ -32,10 +38,11 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "2",
       occupants: "5-7"
     },
-    image: "https://example.com/image2.jpg",
+    image: "/assets/images/cabin.png",
     discount: "30"
   },
   {
+    id: 3,
     name: "Cozy Desert Retreat",
     address: {
       state: "Palm Springs",
@@ -50,10 +57,11 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "1",
       occupants: "2-3"
     },
-    image: "https://example.com/image3.jpg",
+    image: "/assets/images/earthenhouse.png",
     discount: ""
   },
   {
+    id: 4,
     name: "City Lights Penthouse",
     address: {
       state: "New York",
@@ -68,10 +76,11 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "2",
       occupants: "2-4"
     },
-    image: "https://example.com/image4.jpg",
+    image: "/assets/images/privateroom.png",
     discount: "15"
   },
   {
+    id: 5,
     name: "Riverside Cabin",
     address: {
       state: "Queenstown",
@@ -86,10 +95,11 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "2",
       occupants: "4-6"
     },
-    image: "https://example.com/image5.jpg",
+    image: "/assets/images/residence.png",
     discount: "20"
   },
   {
+    id: 6,
     name: "Modern Beachfront Villa",
     address: {
       state: "Sidemen",
@@ -104,10 +114,11 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "4",
       occupants: "8-10"
     },
-    image: "https://example.com/image6.jpg",
+    image: "/assets/images/luxury.png",
     discount: ""
   },
   {
+    id: 7,
     name: "Lakeside Chalet",
     address: {
       state: "Banff",
@@ -122,10 +133,11 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "3",
       occupants: "4-5"
     },
-    image: "https://example.com/image7.jpg",
+    image: "/assets/images/palais.png",
     discount: "10"
   },
   {
+    id: 8,
     name: "Tropical Garden Villa",
     address: {
       state: "Koh Samui",
@@ -140,10 +152,11 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "3",
       occupants: "5-6"
     },
-    image: "https://example.com/image8.jpg",
+    image: "/assets/images/villa.png",
     discount: "25"
   },
   {
+    id: 9,
     name: "Urban Loft",
     address: {
       state: "Berlin",
@@ -158,10 +171,11 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "1",
       occupants: "2-3"
     },
-    image: "https://example.com/image9.jpg",
+    image: "/assets/images/oui.png",
     discount: ""
   },
   {
+    id: 10,
     name: "Secluded Forest Cabin",
     address: {
       state: "Whistler",
@@ -176,10 +190,11 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "2",
       occupants: "5-7"
     },
-    image: "https://example.com/image10.jpg",
+    image: "/assets/images/designer.png",
     discount: "40"
   },
   {
+    id: 11,
     name: "Cliffside Villa",
     address: {
       state: "Amalfi",
@@ -194,10 +209,11 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "4",
       occupants: "6-8"
     },
-    image: "https://example.com/image11.jpg",
+    image: "/assets/images/royal.png",
     discount: "50"
   },
   {
+    id: 12,
     name: "Coastal Escape Villa",
     address: {
       state: "Noosa",
@@ -212,10 +228,11 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "3",
       occupants: "4-6"
     },
-    image: "https://example.com/image12.jpg",
+    image: "/assets/images/mayor.png",
     discount: ""
   },
   {
+    id: 13,
     name: "Historical Villa",
     address: {
       state: "Florence",
@@ -230,10 +247,11 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "2",
       occupants: "2-4"
     },
-    image: "https://example.com/image13.jpg",
+    image: "/assets/images/casa.png",
     discount: "35"
   },
   {
+    id: 14,
     name: "Downtown Apartment",
     address: {
       state: "Tokyo",
@@ -248,10 +266,11 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "1",
       occupants: "2"
     },
-    image: "https://example.com/image14.jpg",
+    image: "/assets/images/palais.png",
     discount: ""
   },
   {
+    id: 15,
     name: "Luxury Safari Lodge",
     address: {
       state: "Serengeti",
@@ -266,10 +285,11 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "4",
       occupants: "6-8"
     },
-    image: "https://example.com/image15.jpg",
+    image: "/assets/images/residence.png",
     discount: "20"
   },
   {
+    id: 16,
     name: "Countryside Cottage",
     address: {
       state: "Cotswolds",
@@ -284,10 +304,11 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "1",
       occupants: "2-4"
     },
-    image: "https://example.com/image16.jpg",
+    image: "/assets/images/earthenhouse.png",
     discount: "25"
   },
   {
+    id: 17,
     name: "Riverfront Mansion",
     address: {
       state: "Paris",
@@ -302,10 +323,11 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "3",
       occupants: "6-8"
     },
-    image: "https://example.com/image17.jpg",
+    image: "/assets/images/whitestone.png",
     discount: "30"
   },
   {
+    id: 18,
     name: "Ski Chalet",
     address: {
       state: "Zermatt",
@@ -320,10 +342,11 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "3",
       occupants: "4-5"
     },
-    image: "https://example.com/image18.jpg",
+    image: "/assets/images/earthenhouse.png",
     discount: ""
   },
   {
+    id: 19,
     name: "Island Paradise Villa",
     address: {
       state: "Mahe",
@@ -338,10 +361,11 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "5",
       occupants: "8-10"
     },
-    image: "https://example.com/image19.jpg",
+    image: "/assets/images/earthenhouse.png",
     discount: "60"
   },
   {
+    id: 20,
     name: "Clifftop Retreat",
     address: {
       state: "Cape Town",
@@ -356,7 +380,21 @@ export const PROPERTYLISTINGSAMPLE: PropertyProps []  =  [
       shower: "3",
       occupants: "4-5"
     },
-    image: "https://example.com/image20.jpg",
+    image: "/assets/images/privateroom.png",
     discount: ""
   }
+];
+// ...existing code...
+
+
+export const HERO_BANNER = "/assets/images/Hero.png"
+
+export const FILTERS = [
+  "Top Villa",
+  "Free Reschedule",
+  "Book Now, Pay Later",
+  "Self Checkin",
+  "Instant Book",
+  "Filter",
+  "Sort by: Highest Price"
 ];
