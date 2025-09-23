@@ -9,7 +9,11 @@
     "lint": "next lint"
   },
   "dependencies": {
+<<<<<<< HEAD
     "axios": "^1.12.2",
+=======
+    "axios": "^1.11.0",
+>>>>>>> 4fbd49e26e553d097930661aec54ad17c7617eab
     "next": "15.4.2",
     "react": "19.1.0",
     "react-dom": "19.1.0"
@@ -17,6 +21,7 @@
   "devDependencies": {
     "@eslint/eslintrc": "^3",
     "@tailwindcss/postcss": "^4",
+<<<<<<< HEAD
     "@types/axios": "^0.9.36",
     "@types/node": "^20",
     "@types/react": "^19",
@@ -26,6 +31,14 @@
     "eslint-config-next": "15.4.2",
     "postcss": "^8.5.6",
     "tailwindcss": "^4.1.13",
+=======
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "15.4.2",
+    "tailwindcss": "^4",
+>>>>>>> 4fbd49e26e553d097930661aec54ad17c7617eab
     "typescript": "^5"
   }
 }
